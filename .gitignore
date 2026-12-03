@@ -1,0 +1,4 @@
+reference/
+.env
+.env.*
+.claude/settings.local.json
