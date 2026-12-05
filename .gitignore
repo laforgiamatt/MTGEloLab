@@ -1,4 +1,7 @@
 reference/
+roadmap/
+docs/
+.DS_Store
 .env
 .env.*
 .claude/settings.local.json
